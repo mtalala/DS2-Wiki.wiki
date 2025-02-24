@@ -2,11 +2,11 @@
 
 <br>
 
-  > CAROLINA SUN RAMOS NANTES DE CASTILHO - 10386494 <br>
-> JULIA DAGRELA ARAUJO -  10426655 <br>
-> LUANA XIN YI WU - 10418571 <br>
-> MILLIE TALALA ZOGHEIB - 10443653 <br>
-> RAFAEL CARVALHO CORDEIRO -  10437533 <br>
+  CAROLINA SUN RAMOS NANTES DE CASTILHO - 10386494 <br>
+JULIA DAGRELA ARAUJO -  10426655 <br>
+LUANA XIN YI WU - 10418571 <br>
+MILLIE TALALA ZOGHEIB - 10443653 <br>
+RAFAEL CARVALHO CORDEIRO -  10437533 <br>
 
 <br>
 
@@ -66,8 +66,7 @@ Escalabilidade:
 
 
 - **Descrição dos casos de uso de forma resumida:** <br>
-O Cliente busca um livro no catálogo e, se disponível, solicita o empréstimo. Se o livro estiver indisponível, o cliente pode reservá-lo e o Sistema notificará quando estiver disponível. Durante o período de empréstimo, o cliente pode renovar caso não haja reservas. Antes do prazo final, o Cliente deve devolver o livro. Se houver atraso, o Sistema irá notificar o Cliente e o Bibliotecário. Após a devolução do livro, o Sistema calcula a multa, e o Cliente pode realizar o pagamento, concluindo a transação.
-O Bibliotecário cadastra e atualiza informações dos livros, garantindo a organização do acervo. O Sistema autentifica esses cadastros. O bibliotecário registra empréstimos e devoluções, verificando se houve atraso. Além disso, pode cadastrar clientes, o qual será autenticado pelo Sistema, permitindo que utilizem os serviços da biblioteca.
+     O Cliente busca um livro no catálogo e, se disponível, solicita o empréstimo. Se o livro estiver indisponível, o cliente pode reservá-lo e o Sistema notificará quando estiver disponível. Durante o período de empréstimo, o cliente pode renovar caso não haja reservas. Antes do prazo final, o Cliente deve devolver o livro. Se houver atraso, o Sistema irá notificar o Cliente e o Bibliotecário. Após a devolução do livro, o Sistema calcula a multa, e o Cliente pode realizar o pagamento, concluindo a transação. <br> O Bibliotecário cadastra e atualiza informações dos livros, garantindo a organização do acervo. O Sistema autentifica esses cadastros. O bibliotecário registra empréstimos e devoluções, verificando se houve atraso. Além disso, pode cadastrar clientes, o qual será autenticado pelo Sistema, permitindo que utilizem os serviços da biblioteca.
 
 - **Descrição completa do caso de uso crítico:** <br>
 
