@@ -79,6 +79,8 @@ Escalabilidade:
 - **Diagrama de caso de uso UML:** <br>
 
 ![image](https://github.com/user-attachments/assets/bc36e561-2a16-487c-9306-1155cec47a92)
+
+
 [Diagrama de caso de uso.pdf](https://github.com/user-attachments/files/18952059/Diagrama.de.caso.de.uso.pdf)
 
 
