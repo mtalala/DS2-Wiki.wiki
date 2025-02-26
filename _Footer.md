@@ -56,17 +56,10 @@ Escalabilidade:
 > Registrar devolução <br>
 > Cadastrar cliente <br>
 
-**Sistema:** 
-> Notificar atrasos <br>
-> Verificar disponibilidade <br>
-> Notificar disponibilidade <br>
-> Calcular multa <br>
-> Emitir nota fiscal <br>
-> Autenticar cadastro <br>
-
-
 - **Descrição dos casos de uso de forma resumida:** <br>
-     O Cliente busca um livro no catálogo e, se disponível, solicita o empréstimo. Se o livro estiver indisponível, o cliente pode reservá-lo e o Sistema notificará quando estiver disponível. Durante o período de empréstimo, o cliente pode renovar caso não haja reservas. Antes do prazo final, o Cliente deve devolver o livro. Se houver atraso, o Sistema irá notificar o Cliente e o Bibliotecário. Após a devolução do livro, o Sistema calcula a multa, e o Cliente pode realizar o pagamento, concluindo a transação. <br> O Bibliotecário cadastra e atualiza informações dos livros, garantindo a organização do acervo. O Sistema autentifica esses cadastros. O bibliotecário registra empréstimos e devoluções, verificando se houve atraso. Além disso, pode cadastrar clientes, o qual será autenticado pelo Sistema, permitindo que utilizem os serviços da biblioteca.
+     O Cliente busca um livro no catálogo. O Sistema verifica sua disponibilidade. Se disponível, o Cliente solicita o empréstimo. Caso o livro esteja indisponível, o Cliente reserva o livro. O Sistema notifica o Cliente assim que estiver disponível. Durante o período de empréstimo, o Cliente pode renovar o prazo, desde que não haja reservas. Antes do vencimento, o Cliente deve devolver o livro. Se houver atraso, o Sistema notifica tanto o Cliente quanto o Bibliotecário. Após a devolução, o Sistema calcula a multa, caso houver, e o Cliente pode efetuar o pagamento. O Sistema emite a nota fiscal da multa, encerrando a transação.
+
+<br>   O Bibliotecário cadastra e atualiza informações dos livros. Esses registros são autenticados pelo Sistema. Bibliotecário também registra empréstimos e devoluções no Sistema, verificando eventuais atrasos. Além disso, pode cadastrar novos clientes, que são autenticados pelo Sistema antes de utilizarem os serviços da biblioteca.
 
 - **Descrição completa do caso de uso crítico:** <br>
 
