@@ -25,20 +25,20 @@ Ao clicar no ícone da biblioteca presente em todas as páginas, o usuário Clie
 
 Slide 2
 
-Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o ícone foi acessado.
-Esta página exibe o perfil do usuário Cliente com suas informações e um botão para Logout.
+1. Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o ícone foi acessado.
+2. Esta página exibe o perfil do usuário Cliente com suas informações e um botão para Logout.
 
 Slide 3
 
-Esta página exibe para o Bibliotecário um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o ícone foi acessado.
-Esta página exibe o perfil do usuário Bibliotecário com suas informações e um botão para Logout.
+1. Esta página exibe para o Bibliotecário um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o ícone foi acessado.
+2. Esta página exibe o perfil do usuário Bibliotecário com suas informações e um botão para Logout.
 
 Slide 4
 
-Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Catálogo foi acessado.
-Esta página apresenta o catálogo com os livros da biblioteca, e possui uma barra superior para realizar a pesquisa por nome do livro, o livro foi acessado.
-Esta página possui as informações sobre o livro, indica a disponibilidade Disponível e possui um botão para realizar o empréstimo, o botão de empréstimo foi pressionado.
-Esta página exibe uma instrução para o usuário Cliente sobre como finalizar o requerimento de empréstimo.
+1. Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Catálogo foi acessado.
+2. Esta página apresenta o catálogo com os livros da biblioteca, e possui uma barra superior para realizar a pesquisa por nome do livro, o livro foi acessado.
+3. Esta página possui as informações sobre o livro, indica a disponibilidade Disponível e possui um botão para realizar o empréstimo, o botão de empréstimo foi pressionado.
+4. Esta página exibe uma instrução para o usuário Cliente sobre como finalizar o requerimento de empréstimo.
 
 Slide 5
 
