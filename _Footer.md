@@ -2,7 +2,7 @@
 
 <br>
 
-### 👥 Integrantes do Grupo <br>
+## 👥 Integrantes do Grupo <br>
 * CAROLINA SUN RAMOS NANTES DE CASTILHO - 10386494 <br>
 * JULIA DAGRELA ARAUJO -  10426655 <br>
 * LUANA XIN YI WU - 10418571 <br>
@@ -11,25 +11,32 @@
 
 <br>
 
-## Cenário de Negócio / Concepção - Biblioteca
+# Cenário de Negócio / Concepção - Biblioteca
 
-
-### 📌 **O problema ou oportunidade percebida:** <br>
+## 📌 **O problema ou oportunidade percebida:** 
 Bibliotecas enfrentam dificuldades na gestão de empréstimos, estoque e recomendação de títulos para clientes.
 
-### 📌 **A razão ou justificativa para esta demanda:** <br>
+<br>
+
+## 📌 **A razão ou justificativa para esta demanda:** 
 O controle manual ou sistemas defasados podem gerar perda de livros, demora na localização de exemplares e baixa eficiência no atendimento.
 A digitalização e automação dos processos de empréstimo, venda e recomendação de livros permitem maior controle do acervo, melhor experiência para leitores/clientes e otimização do tempo dos funcionários.
 
-### 📌 **Descrição sucinta do produto de software que será produzido:** <br>
+<br>
+
+## 📌 **Descrição sucinta do produto de software que será produzido:** 
 Um sistema web e mobile para bibliotecas e livrarias que permite gerenciar empréstimos e reservas de livros, com funcionalidades como controle de estoque, recomendações personalizadas, listas de espera e notificações automáticas.
 
-### 📌 **Clientes, usuários e demais envolvidos/impactados:** <br>
+<br>
+
+## 📌 **Clientes, usuários e demais envolvidos/impactados:** <br>
 * Clientes: Bibliotecas públicas e privadas <br> 
 * Usuários: Bibliotecários, estudantes (e leitores em geral??) <br>
 * Impactados: Administração das instituições, fornecedores de livros e editoras.?
 
-### 📌 **Principais critérios de qualidade para o produto:** <br>
+<br>
+
+## 📌 **Principais critérios de qualidade para o produto:** <br>
 * Usabilidade: Interface intuitiva e fácil navegação
 * Desempenho: Tempo de resposta ágil para consultas e operações
 * Segurança: Proteção de dados dos usuários e controle de acessos
@@ -37,9 +44,9 @@ Um sistema web e mobile para bibliotecas e livrarias que permite gerenciar empr�
 
 <br>
 
-##  Modelo de caso de uso:
+#  Modelo de caso de uso:
 
-### 📌 **Identificação casos de uso de negócio por ator** <br>
+## 📌 **Identificação casos de uso de negócio por ator** <br>
 
 👤 **Cliente:** <br>
 > Buscar catálogo <br>
@@ -54,14 +61,78 @@ Um sistema web e mobile para bibliotecas e livrarias que permite gerenciar empr�
 > Atualizar informações de livro <br> 
 > Registrar empréstimo <br>
 > Registrar devolução <br>
+> Registrar renovacao emprestimo <br>
 > Cadastrar cliente <br>
+> Buscar catálogo <br>
 
-### 📌 Descrição dos casos de uso de forma resumida:<br>
 
-    
-O Bibliotecário cadastra e atualiza informações dos livros. Esses registros são autenticados pelo Sistema. Bibliotecário também registra empréstimos e devoluções no Sistema, verificando eventuais atrasos. Além disso, pode cadastrar novos clientes, que são autenticados pelo Sistema antes de utilizarem os serviços da biblioteca.
+## 📌 Descrição dos casos de uso de forma resumida:<br>
+
+## 👤**Bibliotecário:** 
+
+1- Cadastrar livro:
+O Bibliotecário recebe um livro novo para cadastrar no Sistema de Biblioteca, preenche os
+campos indicados com as informações do livro. O Sistema verifica se há algum campo vazio,
+todos os campos devem estar preenchidos para prosseguir. O Bibliotecário confirma o envio das
+informações e o Sistema realiza o registro.
+
+2-Atualizar infolivro:
+O Bibliotecário busca o livro que deseja modificar, seleciona, realiza as alterações nas
+informações do livro nos campos indicados, o Sistema verifica se as informações são válidas e
+realiza o registro.
+
+3-Registrar emprésGmo:
+O Cliente chega no local de registro com o livro, o Bibliotecário preenche as informações sobre o
+emprésGmo, o Sistema verifica os dados, e realiza o registro.
+
+4- Registrar devolucao:
+O Cliente chega no local de registro com o livro, o Bibliotecário preenche a data de devolução,
+envia as informações, o Sistema realiza o registro e verifica eventuais atrasos, e exibe. 
+
+5 - Registrar renovação do empréstimo
+<FAZER>
+
+6- Cadastrar cliente:
+O Cliente chega no local de registro, informa seus dados cadastrais, o Bibliotecário preenche as
+informações nos campos indicados, o Sistema verifica, o Cliente é cadastrado.
+
+7-Buscar catalogo:
+O Bibliotecário procura um livro no catálogo, o Sistema retorna os itens encontrados, e informa sua
+disponibilidade. 
+
+
+## 👤 **Cliente:** <br>
+
+1- Buscar catalogo:
+O Cliente procura um livro no catálogo, o Sistema retorna os itens encontrados, e informa sua
+disponibilidade. 
+
+2- Reservar livro:
+O Cliente busca um livro que está indisponível, solicita a reserva do livro, o Sistema recebe o
+pedido com as informações e realiza o registro, vinculando o Cliente na fila.
+
+3- Solicitar empréstimo:
+O Cliente busca um livro que está disponível, solicita o empréstimo do livro, o Bibliotecário
+preenche inicia um novo pedido de empréstimo e preenche as informações, o Sistema recebe o
+pedido com as informações e realiza o registro, vinculando o Cliente ao livro emprestado.
+
+4- Renovar empréstimo:
+O Cliente deseja renovar o empréstimo durante o período, solicita a renovação, o Bibliotecário
+inicia um novo pedido de renovação, o Sistema verifica se há reservas vinculadas ao livro, o
+Bibliotecário prossegue com a solicitação caso esteja disponível, o Sistema realiza a renovação
+da data de devolução.
+
+5- Devolver livro:
+O Cliente chega no local para devolver o livro, o Bibliotecário registra a devolução, o Sistema
+realiza o registro e verifica se houve atraso, o valor é calculado com base na data de devolução.
+
+6- Realizar pagamento:
+O Sistema calcula o valor com base nas datas de emprésGmo e devolução, o Bibliotecário emite
+a fatura com o valor calculado, o Sistema disponibiliza as opções de pagamento, o Bibliotecário
+pergunta ao Cliente e seleciona no Sistema o método escolhido, o Cliente efetua o pagamento,
+o Sistema registra o pagamento. 
+
 <br> 
-O Cliente busca um livro no catálogo. O Sistema verifica sua disponibilidade. Se disponível, o Cliente solicita o empréstimo. Caso o livro esteja indisponível, o Cliente reserva o livro. O Sistema notifica o Cliente assim que estiver disponível. Durante o período de empréstimo, o Cliente pode renovar o prazo, desde que não haja reservas. Antes do vencimento, o Cliente deve devolver o livro. Se houver atraso, o Sistema notifica tanto o Cliente quanto o Bibliotecário. Após a devolução, o Sistema calcula a multa, caso houver, e o Cliente pode efetuar o pagamento. O Sistema emite a nota fiscal da multa, encerrando a transação.
 
 ### 📌 **Descrição completa do caso de uso crítico:** <br>
 
