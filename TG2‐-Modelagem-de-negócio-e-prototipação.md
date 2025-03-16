@@ -62,71 +62,71 @@ Esta página exibe as informações, datas, e outros dados sobre os empréstimos
 
 Slide 8
 
-Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site Esta página contém os campos para serem preenchidos pelo Bibliotecário, e dois botões para cancelar e registrar um novo empréstimo, o botão de Novo Empréstimo foi pressionado.e um ícone para acessar o perfil do usuário, a Devolução do Livro foi acessada.
-Esta página apresenta as instruções sobre a devolução do livro na biblioteca.
+1. Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, a Devolução do Livro foi acessada.
+2. Esta página apresenta as instruções sobre a devolução do livro na biblioteca.
 
 Slide 9
 
-Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, a Notificações foi acessada.
-Esta página exibe as notificações com as atualizações e avisos do site.
+1. Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, a Notificações foi acessada.
+2. Esta página exibe as notificações com as atualizações e avisos do site.
 
 Slide 10
 
-Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, as Pendências foram acessadas.
-Está página apresenta um alerta sobre uma multa pendente, a multa foi acessada.
-Esta página contém as informações sobre a fatura e um botão para prosseguir com o pagamento da multa, o botão de pagamento foi pressionado.
-Esta página exibe dois botões com as opções de pagamento do usuário Cliente, o botão foi selecionado.
+1. Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, as Pendências foram acessadas.
+2. Está página apresenta um alerta sobre uma multa pendente, a multa foi acessada.
+3. Esta página contém as informações sobre a fatura e um botão para prosseguir com o pagamento da multa, o botão de pagamento foi pressionado.
+4. Esta página exibe dois botões com as opções de pagamento do usuário Cliente, o botão foi selecionado.
 
 Slide 11
 
-Esta página exibe um aviso de que o pagamento de forma 1 foi realizado
-      5.    Esta página exibe um aviso de que o pagamento de forma 2 foi realizado
+5. Esta página exibe um aviso de que o pagamento de forma 1 foi realizado
+5. Esta página exibe um aviso de que o pagamento de forma 2 foi realizado
 
 Slide 12
 
-Esta página exibe para o Bibliotecário um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Catálogo foi acessado.
-Esta página apresenta o catálogo com os livros da biblioteca, possui uma barra superior para realizar a pesquisa por nome do livro, e dois botões para o Bibliotecário, o botão de atualizar as informações do livro foi pressionado.
-Esta página contém os campos para serem preenchidos pelo Bibliotecário e dois botões para cancelar e salvar as alterações, o botão de Salvar Mudanças foi pressionado.
-Esta página exibe a confirmação sobre as alterações realizadas.
+1. Esta página exibe para o Bibliotecário um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Catálogo foi acessado.
+3. Esta página apresenta o catálogo com os livros da biblioteca, possui uma barra superior para realizar a pesquisa por nome do livro, e dois botões para o Bibliotecário, o botão de atualizar as informações do livro foi pressionado.
+4. Esta página contém os campos para serem preenchidos pelo Bibliotecário e dois botões para cancelar e salvar as alterações, o botão de Salvar Mudanças foi pressionado.
+5. Esta página exibe a confirmação sobre as alterações realizadas.
 
 Slide 13
 
-Esta página exibe para o Bibliotecário um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Catálogo foi acessado.
-Esta página apresenta o catálogo com os livros da biblioteca, possui uma barra superior para realizar a pesquisa por nome do livro, e dois botões para o Bibliotecário, o botão de adicionar livro foi pressionado.
-Esta página contém os campos para serem preenchidos pelo Bibliotecário e dois botões para cancelar e salvar as alterações, o botão de Salvar informações foi pressionado.
-Esta página exibe um aviso de que as informações foram salvas com sucesso.
+1. Esta página exibe para o Bibliotecário um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Catálogo foi acessado.
+2. Esta página apresenta o catálogo com os livros da biblioteca, possui uma barra superior para realizar a pesquisa por nome do livro, e dois botões para o Bibliotecário, o botão de adicionar livro foi pressionado.
+3. Esta página contém os campos para serem preenchidos pelo Bibliotecário e dois botões para cancelar e salvar as alterações, o botão de Salvar informações foi pressionado.
+4. Esta página exibe um aviso de que as informações foram salvas com sucesso.
 
 Slide 14
 
-Esta página exibe para o Bibliotecário um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, os Clientes foram acessados.
-Esta página possui uma lista de clientes cadastrados, apresenta seus dados, e um botão para Adicionar Cliente, o botão foi pressionado.
-Esta página contém os campos para serem preenchidos pelo Bibliotecário, e dois botões para cancelar e adicionar um cliente novo, o botão de adicionar foi pressionado.
-Esta página exibe a confirmação sobre as alterações realizadas.
+1. Esta página exibe para o Bibliotecário um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, os Clientes foram acessados.
+2. Esta página possui uma lista de clientes cadastrados, apresenta seus dados, e um botão para Adicionar Cliente, o botão foi pressionado.
+3. Esta página contém os campos para serem preenchidos pelo Bibliotecário, e dois botões para cancelar e adicionar um cliente novo, o botão de adicionar foi pressionado.
+4. Esta página exibe a confirmação sobre as alterações realizadas.
 
 Slide 15
 
-Esta página exibe para o Bibliotecário um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Gerenciar Empréstimos foi acessado.
-Esta página possui uma lista de clientes cadastrados, apresenta seus dados, e três botões para Registrar Novo Empréstimo, Registrar Renovação Empréstimo e Registrar Devolução, o botão Registrar Novo Empréstimo foi pressionado.
-Esta página contém os campos para serem preenchidos pelo Bibliotecário, e dois botões para cancelar e registrar um novo empréstimo, o botão de Novo Empréstimo foi pressionado.
-Esta página exibe a confirmação de que o empréstimo foi realizado e de que será gerado um recibo.
+1. Esta página exibe para o Bibliotecário um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Gerenciar Empréstimos foi acessado.
+2. Esta página possui uma lista de clientes cadastrados, apresenta seus dados, e três botões para Registrar Novo Empréstimo, Registrar Renovação Empréstimo e Registrar Devolução, o botão Registrar Novo Empréstimo foi pressionado.
+3. Esta página contém os campos para serem preenchidos pelo Bibliotecário, e dois botões para cancelar e registrar um novo empréstimo, o botão de Novo Empréstimo foi pressionado.
+4. Esta página exibe a confirmação de que o empréstimo foi realizado e de que será gerado um recibo.
 
 Slide 16
 
-Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Gerenciar Empréstimos foi acessado.
-Esta página possui uma lista de clientes cadastrados, apresenta seus dados, e três botões para Registrar Novo Empréstimo, Registrar Renovação Empréstimo e Registrar Devolução, o botão de renovação de empréstimo foi pressionado.
-Esta página exibe a confirmação sobre as alterações realizadas.
+1. Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Gerenciar Empréstimos foi acessado.
+2. Esta página possui uma lista de clientes cadastrados, apresenta seus dados, e três botões para Registrar Novo Empréstimo, Registrar Renovação Empréstimo e Registrar Devolução, o botão de renovação de empréstimo foi pressionado.
+3. Esta página exibe a confirmação sobre as alterações realizadas.
 
 Slide 17
 
-Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Gerenciar Empréstimos foi acessado.
-Esta página possui uma lista de clientes cadastrados, apresenta seus dados, e três botões para Registrar Novo Empréstimo, Registrar Renovação Empréstimo e Registrar Devolução, o botão Registrar Devolução foi pressionado.
-Esta página contém os campos para serem preenchidos pelo Bibliotecário, e dois botões para cancelar e confirmar a devolução, o botão de Confirmar Devolução foi pressionado.
-Esta página exibe a fatura a ser paga e um botão para Realizar Pagamento, o botão foi acessado.
+1. Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Gerenciar Empréstimos foi acessado.
+2. Esta página possui uma lista de clientes cadastrados, apresenta seus dados, e três botões para Registrar Novo Empréstimo, Registrar Renovação Empréstimo e Registrar Devolução, o botão Registrar Devolução foi pressionado.
+3. Esta página contém os campos para serem preenchidos pelo Bibliotecário, e dois botões para cancelar e confirmar a devolução, o botão de Confirmar Devolução foi pressionado.
+4. Esta página exibe a fatura a ser paga e um botão para Realizar Pagamento, o botão foi acessado.
 
 Slide 18
 
-Esta página contém as opções de pagamento da devolução, o botão foi selecionado.
-Esta página exibe a confirmação sobre o pagamento realizado.
+1. Esta página contém as opções de pagamento da devolução, o botão foi selecionado.
+2. Esta página exibe a confirmação sobre o pagamento realizado.
 
 
 
