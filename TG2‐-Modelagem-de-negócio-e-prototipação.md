@@ -42,23 +42,23 @@ Slide 4
 
 Slide 5
 
-Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Catálogo foi acessado.
-Esta página apresenta o catálogo com os livros da biblioteca, e possui uma barra superior para realizar a pesquisa por nome do livro, o livro foi acessado.
-Esta página possui as informações sobre o livro, indica a disponibilidade Indisponível e possui um botão para reservar o livro, o botão de reserva foi pressionado.
-Esta página indica o número do usuário Cliente na fila de espera, exibe uma instrução para o usuário Cliente sobre a notificação e como prosseguir com o requerimento de empréstimo.
+1. Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Catálogo foi acessado.
+2. Esta página apresenta o catálogo com os livros da biblioteca, e possui uma barra superior para realizar a pesquisa por nome do livro, o livro foi acessado.
+3. Esta página possui as informações sobre o livro, indica a disponibilidade Indisponível e possui um botão para reservar o livro, o botão de reserva foi pressionado.
+4. Esta página indica o número do usuário Cliente na fila de espera, exibe uma instrução para o usuário Cliente sobre a notificação e como prosseguir com o requerimento de empréstimo.
 
 Slide 6
 
-Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Histórico de Empréstimos foi acessado.
-Esta página possui uma lista com o histórico de empréstimos e informa o estado em que se encontram os empréstimos do usuário Cliente, o empréstimo em andamento foi acessado.
-Esta página possui as informações sobre o livro, apresenta a data de devolução e um botão para realizar a renovação do empréstimo, o botão de renovação foi pressionado.
-Esta página exibe a confirmação da renovação de empréstimo, informa a data de devolução e mais informações.
+1. Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Histórico de Empréstimos foi acessado.
+2. Esta página possui uma lista com o histórico de empréstimos e informa o estado em que se encontram os empréstimos do usuário Cliente, o empréstimo em andamento foi acessado.
+3. Esta página possui as informações sobre o livro, apresenta a data de devolução e um botão para realizar a renovação do empréstimo, o botão de renovação foi pressionado.
+4. Esta página exibe a confirmação da renovação de empréstimo, informa a data de devolução e mais informações.
 
 Slide 7
 
-Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Histórico de Empréstimos foi acessado.
-Esta página possui uma lista com o histórico de empréstimos e informa o estado em que se encontram os empréstimos do usuário Cliente, o empréstimo devolvido ao prazo foi acessado.
-Esta página exibe as informações, datas, e outros dados sobre os empréstimos devolvidos ao prazo pelo cliente 
+1.Esta página exibe para o Cliente um menu de botões com as opções de navegação pelo site e um ícone para acessar o perfil do usuário, o Histórico de Empréstimos foi acessado.
+2. Esta página possui uma lista com o histórico de empréstimos e informa o estado em que se encontram os empréstimos do usuário Cliente, o empréstimo devolvido ao prazo foi acessado.
+3. Esta página exibe as informações, datas, e outros dados sobre os empréstimos devolvidos ao prazo pelo cliente 
 
 Slide 8
 
