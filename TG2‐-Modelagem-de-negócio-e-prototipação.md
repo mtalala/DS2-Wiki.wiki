@@ -11,6 +11,10 @@
 * MILLIE TALALA ZOGHEIB - 10443653 <br>
 * RAFAEL CARVALHO CORDEIRO -  10437533 <br>
 
+# Modelo de Domínio:
+
+# Prototipação:
+
 
 
 
