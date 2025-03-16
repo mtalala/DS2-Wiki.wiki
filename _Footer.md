@@ -90,7 +90,7 @@ O Cliente chega no local de registro com o livro, o Bibliotecário preenche a da
 envia as informações, o Sistema realiza o registro e verifica eventuais atrasos, e exibe. 
 
 5 - Registrar renovação do empréstimo
-<FAZER>
+O Cliente vai até a biblioteca física e deseja renovar o empréstimo durante o período. O Bibliotecário recebe a solicitação e inicia um novo pedido de renovação, o Sistema verifica se há reservas vinculadas ao livro, o Bibliotecário prossegue com a solicitação caso esteja disponível, o Sistema realiza a renovação da data de devolução.
 
 6- Cadastrar cliente:
 O Cliente chega no local de registro, informa seus dados cadastrais, o Bibliotecário preenche as
@@ -117,10 +117,8 @@ preenche inicia um novo pedido de empréstimo e preenche as informações, o Sis
 pedido com as informações e realiza o registro, vinculando o Cliente ao livro emprestado.
 
 4- Renovar empréstimo:
-O Cliente deseja renovar o empréstimo durante o período, solicita a renovação, o Bibliotecário
-inicia um novo pedido de renovação, o Sistema verifica se há reservas vinculadas ao livro, o
-Bibliotecário prossegue com a solicitação caso esteja disponível, o Sistema realiza a renovação
-da data de devolução.
+O Cliente deseja renovar o empréstimo durante o período, solicita a renovação, o Cliente
+inicia um novo pedido de renovação na plataforma, o Sistema verifica se há reservas vinculadas ao livro, caso esteja disponível, o Sistema realiza a renovação da data de devolução.
 
 5- Devolver livro:
 O Cliente chega no local para devolver o livro, o Bibliotecário registra a devolução, o Sistema
@@ -134,13 +132,30 @@ o Sistema registra o pagamento.
 
 <br> 
 
-### 📌 **Descrição completa do caso de uso crítico:** <br>
+## 📌 **Descrição completa do caso de uso crítico: Solicitar Empréstimo** <br>
 
-![image](https://github.com/user-attachments/assets/2787d551-9235-42f8-ad75-c414bb79072d)
+![image](https://github.com/user-attachments/assets/87579c51-1031-431e-8345-daff9280111f)
+<br>
+![image](https://github.com/user-attachments/assets/548a68f0-34df-41f1-82c8-6874c8046491)
+<br>
+![image](https://github.com/user-attachments/assets/bb27310e-5208-4d32-afd1-e4f2114c596b)
+<br>
+![image](https://github.com/user-attachments/assets/b0e9264d-6056-4812-bf28-4ae64790c96a)
+<br>
+![image](https://github.com/user-attachments/assets/75d46a04-942e-438e-95c5-2d7ac0e7e612)
 
-![image](https://github.com/user-attachments/assets/6c0a8c93-7497-4272-baa9-ba789a87e3af)
+<br>
 
-![image](https://github.com/user-attachments/assets/178a1f2a-41f3-471b-aa9d-c2cd258d8128)
+## 📌 **Descrição completa do caso de uso crítico: Devolver Livro** <br>
+
+![image](https://github.com/user-attachments/assets/9ee99402-4d27-460e-b0ff-48e7ba8b23c5)
+<br>
+![image](https://github.com/user-attachments/assets/cfec1495-ae53-45d6-a94f-61acd94b4d62)
+<br>
+![image](https://github.com/user-attachments/assets/373ade41-ae08-439a-9733-6bd94755a891)
+<br>
+![image](https://github.com/user-attachments/assets/938c6b53-fd97-4a7e-b0d0-f147accd55a2)
+
 
 ### 📌 **Diagrama de caso de uso UML:** <br>
 
