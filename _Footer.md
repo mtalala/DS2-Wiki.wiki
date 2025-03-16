@@ -146,6 +146,10 @@ o Sistema registra o pagamento.
 
 <br>
 
+[TG1_caso_de_uso_critico_1.pdf](https://github.com/user-attachments/files/19274704/TG1_caso_de_uso_critico_1.pdf)
+
+<br>
+
 ## 📌 **Descrição completa do caso de uso crítico: Devolver Livro** <br>
 
 ![image](https://github.com/user-attachments/assets/9ee99402-4d27-460e-b0ff-48e7ba8b23c5)
@@ -156,13 +160,12 @@ o Sistema registra o pagamento.
 <br>
 ![image](https://github.com/user-attachments/assets/938c6b53-fd97-4a7e-b0d0-f147accd55a2)
 
+[TG1_caso_de_uso_critico.pdf](https://github.com/user-attachments/files/19274695/TG1_caso_de_uso_critico.pdf)
+
 
 ### 📌 **Diagrama de caso de uso UML:** <br>
 
-![Diagrama de caso de uso (1)](https://github.com/user-attachments/assets/75891957-1f91-45d4-8394-d1d5ce85b8db)
-
-
-[Diagrama de caso de uso (1).pdf](https://github.com/user-attachments/files/18999321/Diagrama.de.caso.de.uso.1.pdf)
+![Diagrama de caso de uso](https://github.com/user-attachments/assets/3add962a-4d3b-4cc8-a697-c9d1c89d7865)
 
 
 
