@@ -1,10 +1,8 @@
-
-
-## TG2‐ Modelagem de negócio e prototipação
+# TG2‐ Modelagem de negócio e prototipação
 
 <br>
 
-## 👥 Integrantes do Grupo <br>
+# 👥 Integrantes do Grupo <br>
 * CAROLINA SUN RAMOS NANTES DE CASTILHO - 10386494 <br>
 * JULIA DAGRELA ARAUJO -  10426655 <br>
 * LUANA XIN YI WU - 10418571 <br>
@@ -13,11 +11,21 @@
 
 <br>
 
-# Modelo de Domínio:
+# 📌 Modelo de Domínio:
 
 <br>
 
-# Prototipação:
+![TG2modeloNegocio](https://github.com/user-attachments/assets/7d5934a5-aa5b-4a21-9bed-19c1309613d9)
+
+## ✏️ Descrição da modelagem: 
+
+As classes conceituais do sistema foram principalmente definidas a partir da análise de frases nominais extraídas de casos de uso relevantes, permitindo a identificação clara dos elementos fundamentais que compõem o domínio do problema.
+
+No que diz respeito ao processo de pagamento de faturas, foram adotados os padrões de análise específicos para o gerenciamento de faturamento e cobrança, como o padrão de "Processamento de Faturas". Esse padrão captura as nuances necessárias para lidar com a criação, validação e recebimento de pagamentos. Além disso, a implementação de outros padrões relacionados a bibliotecas ajudou a estruturar a arquitetura do sistema.
+
+Quanto às modificações realizadas no caso de uso referente ao pagamento, foi alterado a classe associada à fatura, uma vez que as adequamos para o cenário de empréstimo de livro, diferentemente do padrão de venda de produtos. Nesse mesmo sentido, foi-se omitido as interfaces de validação para encaixar no nosso modelo de negócio.
+
+# 📌 Prototipação:
 
 ## Fluxo 1
 
