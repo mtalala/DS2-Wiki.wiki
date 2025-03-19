@@ -15,7 +15,8 @@
 
 <br>
 
-![TG2modeloNegocio](https://github.com/user-attachments/assets/7d5934a5-aa5b-4a21-9bed-19c1309613d9)
+![DiagramaDominioFinal drawio](https://github.com/user-attachments/assets/63abb212-d41a-41aa-a034-aeccf5b41ad1)
+
 
 ## ✏️ Descrição da modelagem: 
 
