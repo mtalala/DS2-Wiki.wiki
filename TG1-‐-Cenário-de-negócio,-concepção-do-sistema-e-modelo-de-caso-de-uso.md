@@ -32,8 +32,8 @@ Um sistema web e mobile para bibliotecas e livrarias que permite gerenciar empr�
 
 ## 📌 **Clientes, usuários e demais envolvidos/impactados:** <br>
 * Clientes: Bibliotecas públicas e privadas <br> 
-* Usuários: Bibliotecários, estudantes (e leitores em geral??) <br>
-* Impactados: Administração das instituições, fornecedores de livros e editoras.?
+* Usuários: Bibliotecários, estudantes <br>
+* Impactados: Administração das instituições, fornecedores de livros e editoras
 
 <br>
 
@@ -72,96 +72,77 @@ Um sistema web e mobile para bibliotecas e livrarias que permite gerenciar empr�
 ## 👤**Bibliotecário:** 
 
 1- Cadastrar livro:
-O Bibliotecário recebe um livro novo para cadastrar no Sistema de Biblioteca, preenche os
-campos indicados com as informações do livro. O Sistema verifica se há algum campo vazio,
-todos os campos devem estar preenchidos para prosseguir. O Bibliotecário confirma o envio das
-informações e o Sistema realiza o registro.
+O Bibliotecário recebe um livro novo para cadastrar no Sistema de Biblioteca. Bibliotecario loga no sistema. Sistema autentifica o login. Bibliotecário acessa o menu de opções e clica no botão de catálogo de livro. Sistema retorna página de catálogo.Bibliotecário clica no botão de cadastrar um novo livro. Sistema retorna um formulário que deve ser preenchido. Bibliotecario preenche os campos indicados com as informações do livro. O Sistema verifica se há algum campo vazio, todos os campos devem estar preenchidos para prosseguir. O Bibliotecário confirma o envio das informações. Sistema realiza o registro.
 
 2-Atualizar infolivro:
-O Bibliotecário busca o livro que deseja modificar, seleciona, realiza as alterações nas
-informações do livro nos campos indicados, o Sistema verifica se as informações são válidas e
-realiza o registro.
+Bibliotecario loga no sistema. Sistema autentifica o login. Bibliotecário acessa o menu de opções e clica no botão de catálogo de livro. Sistema retorna página de catálogo.Bibliotecário clica no botão de atualizar informação de livro. Sistema retorna um formulário que deve ser preenchido. Bibliotecário preenche os campos indicados com as informações atualizadas do livro. Sistema verifica se as informações são válidas. O Bibliotecário confirma o envio das informações. Sistema realiza o registro.
 
-3-Registrar emprésGmo:
-O Cliente chega no local de registro com o livro, o Bibliotecário preenche as informações sobre o
-emprésGmo, o Sistema verifica os dados, e realiza o registro.
+3-Registrar empréstimo:
+O Cliente chega no local de registro com o livro. Bibliotecário, logado e autenticado no sistema, acessa no menu o botão de registrar empréstimo.Sistema retorna formulário.Bibliotecário preenche as informações sobre o empréstimo. Sistema verifica os dados, calcula data de devolução prevista e retorna um recibo com as informações do empréstimo. Bibliotecário imprime uma cópia do recibo e dá para o cliente. Cliente retira o livro com o recibo de informações do empréstimo.
 
 4- Registrar devolucao:
-O Cliente chega no local de registro com o livro, o Bibliotecário preenche a data de devolução,
-envia as informações, o Sistema realiza o registro e verifica eventuais atrasos, e exibe. 
+O Cliente chega no local de registro com o livro.O  Bibliotecário,logado e autenticado no sistema, acessa no menu o botão de registrar devolução. Sistema retorna formulário. Bibliotecário preenche a data de devolução. Sistema realiza o registro de devolução, compara a data de devolução prevista com a data de devolução realizada e exibe se houve atrasos ou não. Caso haja atraso, bibliotecario informa ao cliente.
 
 5 - Registrar renovação do empréstimo
-O Cliente vai até a biblioteca física e deseja renovar o empréstimo durante o período. O Bibliotecário recebe a solicitação e inicia um novo pedido de renovação, o Sistema verifica se há reservas vinculadas ao livro, o Bibliotecário prossegue com a solicitação caso esteja disponível, o Sistema realiza a renovação da data de devolução.
+O Cliente vai até a biblioteca física e deseja renovar o empréstimo durante o período. O Bibliotecário,logado e autenticado no sistema, acessa no menu o botão de registrar renovação de empréstimo. Sistema retorna formulário.Biliotecário preenche formulário. O Sistema verifica disponibilidade e reservas vinculadas ao livro. Bibliotecário prossegue com a solicitação de renovação caso esteja disponível. Sistema realiza a renovação da data de devolução e gera um novo recibo com as informações do empréstimo. Bibliotecário imprime cópia do recibo e devolve livro ao cliente.
 
 6- Cadastrar cliente:
-O Cliente chega no local de registro, informa seus dados cadastrais, o Bibliotecário preenche as
-informações nos campos indicados, o Sistema verifica, o Cliente é cadastrado.
+O Bibliotecário,logado e autenticado no sistema, acessa no menu o botão de registrar novo cliente. Sistema retorna formulário. O Cliente informa seus dados cadastrais. Bibliotecário preenche as informações nos campos indicados. Sistema autentifica as informações. Cliente é cadastrado.
 
 7-Buscar catalogo:
-O Bibliotecário procura um livro no catálogo, o Sistema retorna os itens encontrados, e informa sua
-disponibilidade. 
+Bibliotecario loga no sistema. Sistema autentifica o login. Bibliotecário acessa o menu de opções e clica no botão de catálogo de livro. Sistema retorna página de catálogo. O Bibliotecário procura um livro no catálogo. Sistema retorna os itens encontrados, e informa sua disponibilidade. 
 
 
 ## 👤 **Cliente:** <br>
 
 1- Buscar catalogo:
-O Cliente procura um livro no catálogo, o Sistema retorna os itens encontrados, e informa sua
-disponibilidade. 
+Cliente loga no sistema. Sistema autentifica o login. Cliente acessa o menu de opções e clica no botão de catálogo de livro. Sistema retorna página de catálogo. O Cliente procura um livro no catálogo. O Sistema retorna os itens encontrados, e informa sua disponibilidade. 
 
 2- Reservar livro:
-O Cliente busca um livro que está indisponível, solicita a reserva do livro, o Sistema recebe o
-pedido com as informações e realiza o registro, vinculando o Cliente na fila.
+O Cliente, logado e autenticado no sistema, acessa a opção de catálogo de livro no menu. Sistema retorna página de catálogo. Cliente busca um livro. Sistema retorna indisponível. Cliente solicita reserva. Sistema recebe o pedido com as informações e realiza o registro, vinculando o Cliente na fila de espera.
 
 3- Solicitar empréstimo:
-O Cliente busca um livro que está disponível, solicita o empréstimo do livro, o Bibliotecário
-preenche inicia um novo pedido de empréstimo e preenche as informações, o Sistema recebe o
-pedido com as informações e realiza o registro, vinculando o Cliente ao livro emprestado.
+O cliente, logado e autenticado no sistema, acessa a opção de catálogo de livro no menu. Sistema retorna página de catálogo. Cliente busca um livro. Sistema retorna disponível. Cliente solicita o empréstimo do livro. Sistema valida empréstimo, altera a disponibilidade do livro, vincula o cliente ao livro emprestado, calcula data de devolução limite e gera um comprovante de empréstimo. Cliente vai à biblioteca física retirar o livro, com o comprovante de empréstimo 
 
 4- Renovar empréstimo:
-O Cliente deseja renovar o empréstimo durante o período, solicita a renovação, o Cliente
-inicia um novo pedido de renovação na plataforma, o Sistema verifica se há reservas vinculadas ao livro, caso esteja disponível, o Sistema realiza a renovação da data de devolução.
+O Cliente logado e autenticado no sistema, acessa a opção de renovar empréstimo no menu. Sistema retorna formulário. Cliente preenche formulário. Sistema valida informações e verifica reservas.Cliente prossegue com a solicitação de renovação caso esteja disponível. Sistema realiza a renovação da data de devolução e gera um novo comprovante com as informações do empréstimo.
 
 5- Devolver livro:
-O Cliente chega no local para devolver o livro, o Bibliotecário registra a devolução, o Sistema
-realiza o registro e verifica se houve atraso, o valor é calculado com base na data de devolução.
+O Cliente chega no local para devolver o livro, o Bibliotecário, logado e autenticado no sistema, clica na opção de registrar a devolução no menu. Sistema realiza o registro e verifica se houve atraso, o valor da multa é calculado com base na data de devolução.
 
 6- Realizar pagamento:
-O Sistema calcula o valor com base nas datas de emprésGmo e devolução, o Bibliotecário emite
-a fatura com o valor calculado, o Sistema disponibiliza as opções de pagamento, o Bibliotecário
-pergunta ao Cliente e seleciona no Sistema o método escolhido, o Cliente efetua o pagamento,
-o Sistema registra o pagamento. 
+Cliente devolve livro após a data limite. O biliotecário, registra a devolução. O Sistema calcula o valor com base nas datas de empréstimo e devolução e retorna uma fatura e informa as opções de pagamento. Bibliotecário informa fatura com o valor calculado e as opções de pagamento. Cliente escolhe e efetua o pagamento. Bibliotecário registra forma de pagamento. Sistema registra o pagamento. 
 
 <br> 
 
 ## 📌 **Descrição completa do caso de uso crítico: Solicitar Empréstimo** <br>
 
-![image](https://github.com/user-attachments/assets/87579c51-1031-431e-8345-daff9280111f)
-<br>
-![image](https://github.com/user-attachments/assets/548a68f0-34df-41f1-82c8-6874c8046491)
-<br>
-![image](https://github.com/user-attachments/assets/bb27310e-5208-4d32-afd1-e4f2114c596b)
-<br>
-![image](https://github.com/user-attachments/assets/b0e9264d-6056-4812-bf28-4ae64790c96a)
-<br>
-![image](https://github.com/user-attachments/assets/75d46a04-942e-438e-95c5-2d7ac0e7e612)
+![image](https://github.com/user-attachments/assets/a7c1be76-7865-4849-a2da-adb50251311c)
+
+![image](https://github.com/user-attachments/assets/732b9d4c-0872-4962-9ac2-2eb7a7431e2f)
+
+![image](https://github.com/user-attachments/assets/9af49362-9021-4636-8ee8-5cdf566c29a0)
+
+![image](https://github.com/user-attachments/assets/676a0417-cd07-45c2-a72f-46cbbe40878d)
+
+![image](https://github.com/user-attachments/assets/6a817ed1-0528-41b8-95ce-9e20259283b8)
+
+
 
 <br>
-
-[TG1_caso_de_uso_critico_1.pdf](https://github.com/user-attachments/files/19274704/TG1_caso_de_uso_critico_1.pdf)
 
 <br>
 
 ## 📌 **Descrição completa do caso de uso crítico: Devolver Livro** <br>
 
-![image](https://github.com/user-attachments/assets/9ee99402-4d27-460e-b0ff-48e7ba8b23c5)
-<br>
-![image](https://github.com/user-attachments/assets/cfec1495-ae53-45d6-a94f-61acd94b4d62)
-<br>
-![image](https://github.com/user-attachments/assets/373ade41-ae08-439a-9733-6bd94755a891)
-<br>
-![image](https://github.com/user-attachments/assets/938c6b53-fd97-4a7e-b0d0-f147accd55a2)
+![image](https://github.com/user-attachments/assets/f85b7c87-fe14-434e-b9b3-997e5c6768fc)
 
-[TG1_caso_de_uso_critico.pdf](https://github.com/user-attachments/files/19274695/TG1_caso_de_uso_critico.pdf)
+![image](https://github.com/user-attachments/assets/a20bd2ec-9151-49ae-8cf6-a7f3e5d237d3)
+
+![image](https://github.com/user-attachments/assets/80e11a8c-31b6-4ab1-9967-ad0c8ae32f87)
+
+![image](https://github.com/user-attachments/assets/8d6b32cd-d134-4e03-95e0-41563307cc2a)
+
 
 
 ### 📌 **Diagrama de caso de uso UML:** <br>
