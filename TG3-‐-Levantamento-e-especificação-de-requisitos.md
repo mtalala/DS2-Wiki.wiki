@@ -30,9 +30,8 @@ Este documento tem como objetivo apresentar o levantamento e a especificação d
 
 ## 📌 Segurança 
 
-Toda utilização requer autenticação do usuário através de login e senha de acesso. 
-
-O sistema garante a confidencialidade conforme a lei de proteção de dados. 
+* Toda utilização requer autenticação do usuário através de login e senha de acesso. 
+* O sistema garante a confidencialidade conforme a lei de proteção de dados. 
 
 A segurança dos clientes é uma parte fundamental do sistema, garantir a confidência dos dados do usuário e históricos de empréstimos, assegurando assim o armazenamento seguro e protegido das informações do cliente por criptografia. 
 
@@ -40,9 +39,9 @@ A segurança dos clientes é uma parte fundamental do sistema, garantir a confid
 
 ## 📌 Usabilidade 
 
-A interface do sistema deve ser intuitiva e acessível, permitindo que usuários realizem empréstimos e devoluções sem necessidade de treinamento avançado. 
+* A interface do sistema deve ser intuitiva e acessível, permitindo que usuários realizem empréstimos e devoluções sem necessidade de treinamento avançado. 
 
-O sistema deve adaptar automaticamente seu layout para diferentes dispositivos, como smartphones e computadores, para garantir uma experiência constante em cada formato de tela. 
+* O sistema deve adaptar automaticamente seu layout para diferentes dispositivos, como smartphones e computadores, para garantir uma experiência constante em cada formato de tela. 
 
 A experiência do usuário deve ser simples e eficiente, permitindo que qualquer tarefa seja realizada de forma natural e sem complicações. Além disso, a navegação deve ser consistente, adaptando-se automaticamente a diferentes dispositivos e formatos de tela. 
 
@@ -50,11 +49,11 @@ A experiência do usuário deve ser simples e eficiente, permitindo que qualquer
 
 ## 📌 Confiabilidade 
 
-O sistema deve realizar backups diários dos dados para prevenir a perda de informações em casos de falhas de hardware ou software. 
+* O sistema deve realizar backups diários dos dados para prevenir a perda de informações em casos de falhas de hardware ou software. 
 
-O sistema deve ser capaz de retomar a operação caso seja interrompido durante um processo de empréstimo ou pagamento. 
+* O sistema deve ser capaz de retomar a operação caso seja interrompido durante um processo de empréstimo ou pagamento. 
 
-O sistema deve enviar confirmações de transação para o usuário após operações críticas como pagamentos, empréstimos e devoluções realizados 
+* O sistema deve enviar confirmações de transação para o usuário após operações críticas como pagamentos, empréstimos e devoluções realizados 
 
 A segurança e continuidade das operações devem ser garantidas, com medidas que protejam os dados e permitam a retomada das atividades em caso de falhas. Além disso, a comunicação com o usuário deve ser simples e confiável, sendo exibidas confirmações após transações importantes. 
 
@@ -62,13 +61,13 @@ A segurança e continuidade das operações devem ser garantidas, com medidas qu
 
 ## 📌 Desempenho 
 
-O sistema deve processar solicitações de empréstimo e devolução de livros em um tempo médio inferior a 3 segundos. 
+* O sistema deve processar solicitações de empréstimo e devolução de livros em um tempo médio inferior a 3 segundos. 
 
-O sistema deve garantir que as buscas no catálogo de livros sejam realizadas em no máximo 2 segundos. 
+* O sistema deve garantir que as buscas no catálogo de livros sejam realizadas em no máximo 2 segundos. 
 
-O sistema deve suportar até 100 usuários simultâneos acessando o sistema sem degradação de desempenho 
+* O sistema deve suportar até 100 usuários simultâneos acessando o sistema sem degradação de desempenho 
 
-O sistema deve ser capaz de processar pelo menos 50 requisições simultâneas sem degradação de desempenho. 
+* O sistema deve ser capaz de processar pelo menos 50 requisições simultâneas sem degradação de desempenho. 
 
 A performance do sistema deve ser ágil e eficiente, de forma que as solicitações e buscas sejam processadas rapidamente, sem comprometer a experiência do usuário. Além disso, o sistema precisa suportar diversos acessos simultâneos sem apresentar queda de desempenho. 
 
@@ -110,12 +109,12 @@ A performance do sistema deve ser ágil e eficiente, de forma que as solicitaç�
 
 ## 📌 Descrição dos requisitos Funcionais: 
 
-Bibliotecário - Cadastros (RF01, RF03): 
+* **Bibliotecário - Cadastros (RF01, RF03):** 
 
 O sistema possibilita a adição de novos recursos, como a criação de produtos e clientes novos, e acrescentar suas informações de forma estruturada no momento do cadastro, como nome, descrição, categoria e preço para produtos, além de nome, endereço, contato e outras informações relevantes para clientes. 
  
 
-Bibliotecário - Registros (RF02, RF04, RF05, RF06): 
+* **Bibliotecário - Registros (RF02, RF04, RF05, RF06):**
 
 O sistema é capaz de gerir as informações cadastradas, e realizar o registro de novas ações de empréstimos, devoluções e renovações, garantindo o controle da biblioteca. Os registros devem incluir os detalhes, como a data, o cliente vinculado, o exemplar e os prazos estabelecidos. 
 
