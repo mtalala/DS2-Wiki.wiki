@@ -118,38 +118,36 @@ O sistema possibilita a adição de novos recursos, como a criação de produtos
 
 O sistema é capaz de gerir as informações cadastradas, e realizar o registro de novas ações de empréstimos, devoluções e renovações, garantindo o controle da biblioteca. Os registros devem incluir os detalhes, como a data, o cliente vinculado, o exemplar e os prazos estabelecidos. 
 
-Cliente - Catálogo de livros (RF07, RF08, RF09, RF10): 
+* **Cliente - Catálogo de livros (RF07, RF08, RF09, RF10):**
 
 Para acessar o sistema, o cliente deve autenticar-se utilizando login e senha (RF24). Após a autentificação, o cliente pode navegar pelo catálogo de livros disponíveis na biblioteca. O sistema deve fornecer funcionalidades de busca avançada, permitindo que o cliente filtre os livros por título, autor ou gênero. Uma vez realizada a busca, o sistema exibe os itens encontrados e informa sua disponibilidade em tempo real, permitindo ao cliente tomar decisões sobre reservas ou empréstimos. 
  
 
-Cliente – Reservas (RF11, RF12, RF13):  
+* **Cliente – Reservas (RF11, RF12, RF13):**
 
 Caso um livro desejado não esteja disponível no momento da busca, o cliente opta por realizar uma reserva. Para isso, o sistema processa a solicitação, vinculando o cliente a uma lista de espera para o livro desejado e a posição do cliente na fila de espera. 
  
 
-Cliente – Empréstimo (RF14, RF15, RF16):  
+* **Cliente – Empréstimo (RF14, RF15, RF16):** 
 
 Quando um livro está disponível, o Cliente pode solicitar seu empréstimo diretamente pelo sistema. O sistema deve validar a solicitação, verificando se o cliente atende aos critérios de empréstimo (como o limite de livros emprestados simultaneamente). Caso o empréstimo seja aprovado, o sistema atualiza sua disponibilidade no catálogo, calcular a data limite de devolução e gera um comprovante eletrônico contendo os dados do livro, do cliente e as datas. 
  
 
-Cliente – Renovação de empréstimo (RF17, RF18, RF19, RF20):  
+* **Cliente – Renovação de empréstimo (RF17, RF18, RF19, RF20):** 
 
 O cliente pode solicitar a renovação de um empréstimo diretamente pelo sistema. O sistema deve verificar se há reservas pendentes para o livro em questão. Caso não haja reservas e a renovação seja permitida, o sistema atualiza a data de devolução e gera um novo comprovante com as informações atualizadas do empréstimo. Esse processo garante que os livros sejam compartilhados de forma justa entre os usuários da biblioteca. 
  
 
-Cliente – Devolução de livros (RF06, RF21):  
+* **Cliente – Devolução de livros (RF06, RF21):**
 
 Para devolver um livro, o cliente deve comparecer à biblioteca e entrega ao bibliotecário.   O bibliotecário registra a devolução e o sistema se houve atraso na entrega, valor da fatura. Se o livro foi devolvido dentro do prazo, o sistema atualiza a disponibilidade do livro no catálogo.  
  
 
-Cliente – Pagamento de multas (RF22, RF23):  
+* **Cliente – Pagamento de multas (RF22, RF23):**  
 
 Se um livro for devolvido com atraso, o sistema calcula automaticamente o valor da multa com base no tempo de atraso. Após a confirmação do valor, o sistema apresenta ao cliente as opções de pagamento disponíveis. O cliente pode efetuar o pagamento diretamente na biblioteca. Assim que o pagamento for confirmado o sistema deve registrar a quitação. 
 
- 
-
-Cliente e Bibliotecário - (RF24, RF25):  
+* **Cliente e Bibliotecário - (RF24, RF25):** 
 
 O sistema deve permitir que tanto o cliente quanto o bibliotecário realizem o login para que possam acessar suas respectivas funcionalidades dentro da biblioteca. O login ocorrerá através de um nome de usuário ou e-mail e senha, assegurando que cada usuário só tenha acesso às funcionalidades relacionadas ao seu perfil. 
 
@@ -159,80 +157,79 @@ O sistema deve permitir que tanto o cliente quanto o bibliotecário realizem o l
 
 1. Autenticação Obrigatória 
 
-Todo acesso ao sistema requer autenticação via login e senha (usuário/cliente e bibliotecário). 
+* Todo acesso ao sistema requer autenticação via login e senha (usuário/cliente e bibliotecário). 
 
-Nenhuma ação pode ser realizada sem login e senha validados 
+* Nenhuma ação pode ser realizada sem login e senha validados 
 
-Credenciais devem ser armazenadas de forma criptografada. 
+* Credenciais devem ser armazenadas de forma criptografada. 
 
  
 
 2. Proteção de Dados 
 
-Dados pessoais e históricos de empréstimos devem seguir a  
+* Dados pessoais e históricos de empréstimos devem seguir a  
 
-Acesso a informações sensíveis é restrito por perfil (cliente/bibliotecário). 
+* Acesso a informações sensíveis é restrito por perfil (cliente/bibliotecário). 
 
  
 
 3. Interface  
 
-O sistema deve permitir empréstimos, renovações e buscas sem necessidade de treinamento. 
+* O sistema deve permitir empréstimos, renovações e buscas sem necessidade de treinamento. 
 
-Mensagens de erro devem ser claras e direcionar o usuário à solução. 
+* Mensagens de erro devem ser claras e direcionar o usuário à solução. 
 
-Clientes só veem seus próprios empréstimos; bibliotecários têm acesso completo. 
+* Clientes só veem seus próprios empréstimos; bibliotecários têm acesso completo. 
 
- Apenas bibliotecários podem adicionar títulos ao acervo, com todos os detalhes preenchidos no formulário 
+*  Apenas bibliotecários podem adicionar títulos ao acervo, com todos os detalhes preenchidos no formulário 
 
-Dados de livros podem ser ajustados, mas o histórico de empréstimos não pode ser alterado. 
+* Dados de livros podem ser ajustados, mas o histórico de empréstimos não pode ser alterado. 
 
-Qualquer usuário logado pode procurar livros, filtrando por título, autor ou categoria 
+* Qualquer usuário logado pode procurar livros, filtrando por título, autor ou categoria 
 
  
 
 4. Prazos e Limites 
 
-Cada cliente pode emprestar no máximo 2 livros simultaneamente. 
+* Cada cliente pode emprestar no máximo 2 livros simultaneamente. 
 
-O prazo padrão para devolução é de 7 dias, podendo ser renovado uma vez por mais 7 dias. 
+* O prazo padrão para devolução é de 7 dias, podendo ser renovado uma vez por mais 7 dias. 
 
 2. Renovações  
 
-A renovação só pode ser feita se não houver reserva pendente para o mesmo livro. 
+* A renovação só pode ser feita se não houver reserva pendente para o mesmo livro. 
 
-Renovações podem ser realizadas online ou presencialmente. 
+* Renovações podem ser realizadas online ou presencialmente. 
 
 3. Multas 
 
-Caso um livro seja devolvido após o prazo, será cobrada uma multa de R$ 1,00 por dia de atraso, bloqueando novos empréstimos até o pagamento. 
+* Caso um livro seja devolvido após o prazo, será cobrada uma multa de R$ 1,00 por dia de atraso, bloqueando novos empréstimos até o pagamento. 
 
 4. Reservas 
 
-Se um livro estiver emprestado, o cliente pode entrar na fila e será avisado quando chegar sua vez. 
+* Se um livro estiver emprestado, o cliente pode entrar na fila e será avisado quando chegar sua vez. 
 
-Quando um livro é devolvido, vai direto para o próximo da fila, não ficando disponível para empréstimo geral. 
+* Quando um livro é devolvido, vai direto para o próximo da fila, não ficando disponível para empréstimo geral. 
 
- 
 
 7. Notificação 
 
-Toda ação importante (empréstimo, renovação, pagamento) gera um comprovante para o usuário. 
+* Toda ação importante (empréstimo, renovação, pagamento) gera um comprovante para o usuário. 
 
 8. Sistema e desempenho 
 
-O sistema deve responder em até 3 segundos, mesmo com 100 pessoas usando ao mesmo tempo. 
+* O sistema deve responder em até 3 segundos, mesmo com 100 pessoas usando ao mesmo tempo. 
 
-Backup Diário: Todos os dados são copiados automaticamente para evitar perdas. 
+* Backup Diário: Todos os dados são copiados automaticamente para evitar perdas. 
 
-Recuperação de Falhas: Se o sistema cair durante uma operação, retoma de onde parou sem perder informações. 
+* Recuperação de Falhas: Se o sistema cair durante uma operação, retoma de onde parou sem perder informações. 
 
 9. Restrições e Validações 
 
-Clientes com pendências não podem pegar novos livros. 
+* Clientes com pendências não podem pegar novos livros. 
 
 10. Responsabilidade pelo Livro 
 
-O cliente é responsável por devolver o livro em bom estado. 
+* O cliente é responsável por devolver o livro em bom estado. 
 
-Em caso de perda ou dano, o cliente deverá repor o exemplar ou pagar uma taxa equivalente ao valor do livro. 
+* Em caso de perda ou dano, o cliente deverá repor o exemplar ou pagar uma taxa equivalente ao valor do livro. 
