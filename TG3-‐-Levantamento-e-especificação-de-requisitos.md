@@ -1,5 +1,7 @@
 # TG3 ‐ Levantamento e especificação de requisitos
 
+# Especificação Suplementar 
+
 <br>
 
 # 👥 Integrantes do Grupo <br>
