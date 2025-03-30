@@ -10,7 +10,7 @@
 
 <br>
 
-# Especificação Suplementar 📖 📚
+# Especificação Suplementar 📖
 
 <br>
 
