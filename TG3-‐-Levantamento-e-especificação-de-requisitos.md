@@ -12,19 +12,17 @@
 
 # 📌 Especificação Suplementar 
 
-Histórico de Revisões 
+## Histórico de Revisões 
 
 | Versão | Data | Descrição | Autor |
 |--------------------|-----------|------------|------------|
 | Levantamento e especificação de requisitos |28/03/2025|Primeiro levantamento de requisito. A ser refinada, principalmente durante a elaboração. | Carolina Sun Ramos Nantes de Castilho - 10386494 Julia Dagrela Araujo - 10426655 Luana Xin Yi Wu - 10418571 Millie Talala Zogheib - 10443653 Rafael Carvalho Cordeiro - 10437533 
 
-Introdução 
+## Introdução 
 
 Este documento tem como objetivo apresentar o levantamento e a especificação dos requisitos do sistema para a automação de processos em bibliotecas. Nele, foram definidos os requisitos funcionais e não funcionais necessários para o desenvolvimento do sistema. O trabalho busca implementar um sistema eficiente, seguro e que atenda às necessidades dos usuários, sejam bibliotecários ou clientes. 
 
- 
-
-Segurança 
+## Segurança 
 
 Toda utilização requer autenticação do usuário através de login e senha de acesso. 
 
@@ -32,9 +30,7 @@ O sistema garante a confidencialidade conforme a lei de proteção de dados.
 
 A segurança dos clientes é uma parte fundamental do sistema, garantir a confidência dos dados do usuário e históricos de empréstimos, assegurando assim o armazenamento seguro e protegido das informações do cliente por criptografia. 
 
- 
-
-Usabilidade 
+## Usabilidade 
 
 A interface do sistema deve ser intuitiva e acessível, permitindo que usuários realizem empréstimos e devoluções sem necessidade de treinamento avançado. 
 
@@ -42,9 +38,7 @@ O sistema deve adaptar automaticamente seu layout para diferentes dispositivos, 
 
 A experiência do usuário deve ser simples e eficiente, permitindo que qualquer tarefa seja realizada de forma natural e sem complicações. Além disso, a navegação deve ser consistente, adaptando-se automaticamente a diferentes dispositivos e formatos de tela. 
 
- 
-
-Confiabilidade 
+## Confiabilidade 
 
 O sistema deve realizar backups diários dos dados para prevenir a perda de informações em casos de falhas de hardware ou software. 
 
@@ -54,9 +48,7 @@ O sistema deve enviar confirmações de transação para o usuário após opera�
 
 A segurança e continuidade das operações devem ser garantidas, com medidas que protejam os dados e permitam a retomada das atividades em caso de falhas. Além disso, a comunicação com o usuário deve ser simples e confiável, sendo exibidas confirmações após transações importantes. 
 
- 
-
-Desempenho 
+## Desempenho 
 
 O sistema deve processar solicitações de empréstimo e devolução de livros em um tempo médio inferior a 3 segundos. 
 
@@ -68,9 +60,7 @@ O sistema deve ser capaz de processar pelo menos 50 requisições simultâneas s
 
 A performance do sistema deve ser ágil e eficiente, de forma que as solicitações e buscas sejam processadas rapidamente, sem comprometer a experiência do usuário. Além disso, o sistema precisa suportar diversos acessos simultâneos sem apresentar queda de desempenho. 
 
- 
-
-Lista de Requisitos Funcionais: 
+## Lista de Requisitos Funcionais: 
 
 <br>
 
@@ -102,7 +92,7 @@ Lista de Requisitos Funcionais:
 | RF24 | O bibliotecário deve poder fazer login e autenticar sua identidade. | Alta |
 | RF25 | O cliente deve poder fazer login e autenticar sua identidade. | Alta |
 
-Descrição dos requisitos Funcionais: 
+## Descrição dos requisitos Funcionais: 
 
 Bibliotecário - Cadastros (RF01, RF03): 
 
@@ -113,9 +103,7 @@ Bibliotecário - Registros (RF02, RF04, RF05, RF06):
 
 O sistema é capaz de gerir as informações cadastradas, e realizar o registro de novas ações de empréstimos, devoluções e renovações, garantindo o controle da biblioteca. Os registros devem incluir os detalhes, como a data, o cliente vinculado, o exemplar e os prazos estabelecidos. 
 
-  
-
-Cliente - Catálogo de livros (RF07, RF08, RF09, RF10):  
+Cliente - Catálogo de livros (RF07, RF08, RF09, RF10): 
 
 Para acessar o sistema, o cliente deve autenticar-se utilizando login e senha (RF24). Após a autentificação, o cliente pode navegar pelo catálogo de livros disponíveis na biblioteca. O sistema deve fornecer funcionalidades de busca avançada, permitindo que o cliente filtre os livros por título, autor ou gênero. Uma vez realizada a busca, o sistema exibe os itens encontrados e informa sua disponibilidade em tempo real, permitindo ao cliente tomar decisões sobre reservas ou empréstimos. 
  
@@ -150,9 +138,7 @@ Cliente e Bibliotecário - (RF24, RF25):
 
 O sistema deve permitir que tanto o cliente quanto o bibliotecário realizem o login para que possam acessar suas respectivas funcionalidades dentro da biblioteca. O login ocorrerá através de um nome de usuário ou e-mail e senha, assegurando que cada usuário só tenha acesso às funcionalidades relacionadas ao seu perfil. 
 
- 
-
-Regras de negócio: 
+## Regras de negócio: 
 
 1. Autenticação Obrigatória 
 
