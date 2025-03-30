@@ -14,6 +14,10 @@
 
 Histórico de Revisões 
 
+| Versão | Data | Descrição | Autor |
+|--------------------|-----------|------------|------------|
+| Levantamento e especificação de requisitos |28/03/2025|Primeiro levantamento de requisito. A ser refinada, principalmente durante a elaboração. | Carolina Sun Ramos Nantes de Castilho - 10386494 Julia Dagrela Araujo - 10426655 Luana Xin Yi Wu - 10418571 Millie Talala Zogheib - 10443653 Rafael Carvalho Cordeiro - 10437533 
+
 Introdução 
 
 Este documento tem como objetivo apresentar o levantamento e a especificação dos requisitos do sistema para a automação de processos em bibliotecas. Nele, foram definidos os requisitos funcionais e não funcionais necessários para o desenvolvimento do sistema. O trabalho busca implementar um sistema eficiente, seguro e que atenda às necessidades dos usuários, sejam bibliotecários ou clientes. 
@@ -67,10 +71,6 @@ A performance do sistema deve ser ágil e eficiente, de forma que as solicitaç�
  
 
 Lista de Requisitos Funcionais: 
-
-| Versão | Data | Descrição | Autor |
-|--------------------|-----------|------------|------------|
-| Levantamento e especificação de requisitos |28/03/2025|Primeiro levantamento de requisito. A ser refinada, principalmente durante a elaboração. | Carolina Sun Ramos Nantes de Castilho - 10386494 Julia Dagrela Araujo - 10426655 Luana Xin Yi Wu - 10418571 Millie Talala Zogheib - 10443653 Rafael Carvalho Cordeiro - 10437533 
 
 <br>
 
