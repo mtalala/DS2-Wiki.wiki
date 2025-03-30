@@ -1,7 +1,5 @@
 
 
-<br>
-
 ## 👥 Integrantes do Grupo <br>
 * CAROLINA SUN RAMOS NANTES DE CASTILHO - 10386494 <br>
 * JULIA DAGRELA ARAUJO -  10426655 <br>
