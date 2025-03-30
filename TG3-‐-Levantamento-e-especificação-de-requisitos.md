@@ -155,7 +155,7 @@ O sistema deve permitir que tanto o cliente quanto o bibliotecário realizem o l
 
 ## 📌 Regras de negócio: 
 
-1. Autenticação Obrigatória 
+**1. Autenticação Obrigatória **
 
 * Todo acesso ao sistema requer autenticação via login e senha (usuário/cliente e bibliotecário). 
 
@@ -165,7 +165,7 @@ O sistema deve permitir que tanto o cliente quanto o bibliotecário realizem o l
 
  
 
-2. Proteção de Dados 
+**2. Proteção de Dados** 
 
 * Dados pessoais e históricos de empréstimos devem seguir a  
 
@@ -173,7 +173,7 @@ O sistema deve permitir que tanto o cliente quanto o bibliotecário realizem o l
 
  
 
-3. Interface  
+**3. Interface  **
 
 * O sistema deve permitir empréstimos, renovações e buscas sem necessidade de treinamento. 
 
@@ -189,34 +189,34 @@ O sistema deve permitir que tanto o cliente quanto o bibliotecário realizem o l
 
  
 
-4. Prazos e Limites 
+**4. Prazos e Limites **
 
 * Cada cliente pode emprestar no máximo 2 livros simultaneamente. 
 
 * O prazo padrão para devolução é de 7 dias, podendo ser renovado uma vez por mais 7 dias. 
 
-2. Renovações  
+**2. Renovações  **
 
 * A renovação só pode ser feita se não houver reserva pendente para o mesmo livro. 
 
 * Renovações podem ser realizadas online ou presencialmente. 
 
-3. Multas 
+**3. Multas **
 
 * Caso um livro seja devolvido após o prazo, será cobrada uma multa de R$ 1,00 por dia de atraso, bloqueando novos empréstimos até o pagamento. 
 
-4. Reservas 
+**4. Reservas **
 
 * Se um livro estiver emprestado, o cliente pode entrar na fila e será avisado quando chegar sua vez. 
 
 * Quando um livro é devolvido, vai direto para o próximo da fila, não ficando disponível para empréstimo geral. 
 
 
-7. Notificação 
+**7. Notificação **
 
 * Toda ação importante (empréstimo, renovação, pagamento) gera um comprovante para o usuário. 
 
-8. Sistema e desempenho 
+**8. Sistema e desempenho **
 
 * O sistema deve responder em até 3 segundos, mesmo com 100 pessoas usando ao mesmo tempo. 
 
@@ -224,11 +224,11 @@ O sistema deve permitir que tanto o cliente quanto o bibliotecário realizem o l
 
 * Recuperação de Falhas: Se o sistema cair durante uma operação, retoma de onde parou sem perder informações. 
 
-9. Restrições e Validações 
+**9. Restrições e Validações **
 
 * Clientes com pendências não podem pegar novos livros. 
 
-10. Responsabilidade pelo Livro 
+**10. Responsabilidade pelo Livro **
 
 * O cliente é responsável por devolver o livro em bom estado. 
 
