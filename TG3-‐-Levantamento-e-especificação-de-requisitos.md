@@ -1,7 +1,5 @@
 # TG3 ‐ Levantamento e especificação de requisitos
 
-# Especificação Suplementar 
-
 <br>
 
 # 👥 Integrantes do Grupo <br>
@@ -10,6 +8,10 @@
 * LUANA XIN YI WU - 10418571 <br>
 * MILLIE TALALA ZOGHEIB - 10443653 <br>
 * RAFAEL CARVALHO CORDEIRO -  10437533 <br>
+
+<br>
+
+# Especificação Suplementar 
 
 <br>
 
