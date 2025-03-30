@@ -17,7 +17,7 @@
 ## 📌 Histórico de Revisões 
 
 | Versão | Data | Descrição | Autor |
-|--------------------|-----------|------------|------------|
+|--------------------|-----------|-------|---------------|
 | Levantamento e especificação de requisitos |28/03/2025|Primeiro levantamento de requisito. A ser refinada, principalmente durante a elaboração. | Carolina Sun Ramos Nantes de Castilho <br> Julia Dagrela Araujo <br> Luana Xin Yi Wu <br> Millie Talala Zogheib <br> Rafael Carvalho Cordeiro  
 
 <br>
