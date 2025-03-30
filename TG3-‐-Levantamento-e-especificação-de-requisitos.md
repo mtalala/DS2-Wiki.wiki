@@ -16,11 +16,7 @@ Histórico de Revisões
 
 | Versão | Data | Descrição | Autor |
 |--------------------|-----------|------------|------------|
-| Levantamento e especificação de requisitos |28/03/2025|Primeiro levantamento de requisito. A ser refinada, principalmente durante a elaboração. | Carolina Sun Ramos Nantes de Castilho - 10386494 
-Julia Dagrela Araujo - 10426655 
-Luana Xin Yi Wu - 10418571 
-Millie Talala Zogheib - 10443653 
-Rafael Carvalho Cordeiro - 10437533 
+| Levantamento e especificação de requisitos |28/03/2025|Primeiro levantamento de requisito. A ser refinada, principalmente durante a elaboração. | Carolina Sun Ramos Nantes de Castilho - 10386494 Julia Dagrela Araujo - 10426655 Luana Xin Yi Wu - 10418571 Millie Talala Zogheib - 10443653 Rafael Carvalho Cordeiro - 10437533 
 
 <br>
 
