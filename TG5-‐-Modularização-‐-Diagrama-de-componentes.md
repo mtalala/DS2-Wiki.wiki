@@ -12,11 +12,10 @@
 ## Diagrama de componentes:
 ![image](https://github.com/user-attachments/assets/63a557a8-9ee2-466a-9822-4096101100c7)
 
-Gerenciador Estoque fornece interface para o Gerenciador Empréstimo 
 
-SGBD fornece interface para o Gerenciador Estoque e  Gerenciar Conta, fazendo com que o Banco de dados possa consumir eles, além de que o Gerenciador de Banco de dados depende deles para funcionar, já que essas funcionalidades não são dele, precisando então desses outros componentes, para exibi-las 
+O GerenciadorEstoque disponibiliza uma interface para GerenciamentoEmpréstimo, permitindo a integração entre os dois componentes.
 
-Pagamento sendo um componente  fornece interface para Gerenciamento Empréstimo
+O componente de Pagamento também oferece uma interface ao GerenciamentoEmpréstimos, viabilizando o controle financeiro relacionado às operações de empréstimo.
 
-Então através do Gerenciamento de Empréstimo o usuário poderá Gerenciar o Estoque,
-O usuário também poderá Gerenciar contas. Onde tudo ficará armazenado no Banco de dados.
+O SGBD (Sistema de Gerenciamento de Banco de Dados) fornece interfaces tanto para o GerenciadorEstoque quanto para o GerenciadorConta, possibilitando que essas funcionalidades sejam acessadas e armazenadas no banco de dados.
+
