@@ -9,6 +9,7 @@
 
 <br>
 
+## Diagrama de componentes:
 ![image](https://github.com/user-attachments/assets/63a557a8-9ee2-466a-9822-4096101100c7)
 
 Gerenciador Estoque fornece interface para o Gerenciador Empréstimo 
