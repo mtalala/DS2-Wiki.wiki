@@ -107,22 +107,7 @@ Esse diagrama representa a arquitetura em camadas de um sistema de biblioteca, s
 </li>
 </ul>
 
-<hr>
-<h3>✅ <strong>Vantagens desse modelo</strong></h3>
-<ul>
-<li>
-<p>Separação de responsabilidades: Cada camada tem um papel claro.</p>
-</li>
-<li>
-<p> Facilidade de manutenção: Mudanças em uma camada (como trocar o banco de dados) impactam minimamente as demais. </p>
-</li>
-<li>
-<p>Reutilização de código: A lógica de negócio pode ser reutilizada por diferentes interfaces.</p>
-</li>
-<li>
-<p>Testabilidade: A lógica pode ser testada isoladamente da interface ou da persistência.</p>
-</li>
-</ul>
+
 
 </body>
 </html>
