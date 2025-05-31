@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/b6d4b8bf-0803-42b1-a7f2-e313b9134fc6)
+![image](https://github.com/user-attachments/assets/64a188a7-16c0-4189-b085-52ca74871033)
 
 
 Esse diagrama representa a arquitetura em camadas de um sistema de biblioteca, segundo uma estrutura em quatro camadas Apresentação, Aplicação, Negócio e Persistência. Ele mostra a dependência entre as classes e a separação de responsabilidades.
