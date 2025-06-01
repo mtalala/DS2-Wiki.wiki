@@ -10,95 +10,71 @@
 
 <br>
 
-![image](https://github.com/user-attachments/assets/ceed88bb-bdaa-4781-aca9-d649de2a193f)
 
-# Análise de Padrões Aplicados no Diagrama
+![TG4sequencia](https://github.com/user-attachments/assets/8299cd41-2051-4975-9ef3-287612c0304b)
 
-## 1. Padrão MVC (Model-View-Controller) 
+# Análise de Padrões GRASP Aplicados no Diagrama
 
-**Como foi aplicado**:
-- **Views**: Interface inicial que apresenta opções ao usuário
-- **Controllers**: Recebe a ação do usuário e coordena o fluxo
-- **Models**: Gerencia a lógica de negócio e dados do empréstimo
-
-**Motivo da utilização**:
-- Separar claramente a apresentação (View) da lógica de negócio (Model)
-- Permitir que o Controller gerencie as operações sem acoplamento rígido
-- Facilitar a manutenção e evolução independente dos componentes
-
-## 2. Explicando como usamos o padrão MVC:
-
-### View 
-**Função**: Interface visual que interage com o usuário
-- tela inicial
-- mostra resultados
-- exibe o comprovante final
-
-**Características**:
-- apenas exibe dados e captura interações
-- só recebe dados para exibição, não conhece o Model
-- atualizada por callbacks, quando o Model muda de estado
-
-### Controller
+## 1. Controller
 **Função**: Intermediário que recebe entradas e orquestra ações
-- `solicita empréstimo` (ação inicial)
-- gerencia `getDisponibilidade()` e `abrirEmprestimo()`
+- `CrtllEmprestimo` atua como mediador entre as Views e os Models
+- Conhece View e Model, mas não faz trabalho deles
+- Recebe eventos da `CatalogoView` e `ViewEmprestimo`
+- Coordena o fluxo de empréstimos sem executar lógica de negócio
+- Mantém fluxo de trabalho, sequência lógica de operações
+- Gerencia `getDisponibilidade()` e `abrirEmprestimo()`
 
-**Características**:
-- não retorna dados, só dispara comandos
-- conhece View e Model, mas não faz trabalho deles
-- mantém fluxo de trabalho, sequência lógica de operações
 
-### Model 
-**Função**: Contém a lógica central e dados do sistema
-- `modelEmprestimo` 
-- `calcularDataDevolucao` 
-- `setDisponibilidade` (gestão de estado)
+## 2. Baixo Acoplamento (Low Coupling)
+- Views só conhecem o Controller
+- Models não conhecem Views
+- Comunicação via interfaces bem definidas
 
-**Características**:
-- contém toda lógica de negócio
-- notifica mudanças, avisa a View quando atualizado
+## 3. Especialista da Informação 
+- `Acervo` é especialista em livros (busca, disponibilidade)
+- `Emprestimo` é especialista em regras de empréstimo (cálculo de datas)
+- Cada Model conhece e gerencia seus próprios dados
+
+## 4. Alta Coesão
+
+- `CatalogoView` só lida com exibição do catálogo
+- `View/Emprestimo` só gerencia formulários de empréstimo
+- `Acervo` só manipula dados do acervo
+- `Emprestimo` só gerencia regras de empréstimo
+
+## 5. Criador 
+- `CrtllEmprestimo` cria instâncias de Emprestimo (passo 12)
+- Motivo: Controller tem toda informação necessária para criação
+
+## 6. Fabricação
+- `CrtllEmprestimo` é uma abstração que não existe no domínio, criado para manter baixo acoplamento e alta coesão
+
 
 
 ###  Exemplo do Fluxo de Empréstimo
 
 1
+
    - Usuário interage com a View
    - View apenas registra a interação (não processa)
 
 2.
+
    - Controller detecta a ação e:
      - Valida requisitos
      - Seleciona qual Model acionar
-     - Dispara `modelEmpresário()` com parâmetros
 
 3.
+
    - Model executa:
      - Regras de negócio (`getDisponibilidade()`)
      - Cálculos (`calcularDataDevolucao()`)
      - Atualiza estado (`setDisponibilidade`)
 
 4. 
+
    - Model notifica View dos novos dados
    - View atualiza a interface (`apresenta Comprovante`)
 
 
-
-## Benefícios desta Arquitetura:
-
-1. **Baixo Acoplamento**:
-   - Componentes podem ser modificados isoladamente
-   - Novos tipos de empréstimo podem ser adicionados sem impactar outras partes
-
-2. **Alta Coesão**:
-   - Cada classe tem responsabilidade única e bem definida
-   - Lógica relacionada fica agrupada no mesmo componente
-
-3. **Extensibilidade**:
-   - Novos estados de disponibilidade podem ser adicionados
-   - Novas estratégias de cálculo de datas são fáceis de implementar
-
-4. **Manutenibilidade**:
-   - Mudanças na interface não afetam a lógica de negócio
-   - Regras complexas ficam encapsuladas nos objetos apropriados
 
