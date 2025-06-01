@@ -1,7 +1,7 @@
-![image](https://github.com/user-attachments/assets/64a188a7-16c0-4189-b085-52ca74871033)
+![image](https://github.com/user-attachments/assets/7ff8235c-25c6-48f9-9e2c-a4d637736bab)
 
 
-Esse diagrama representa a arquitetura em camadas de um sistema de biblioteca, segundo uma estrutura em quatro camadas Apresentação, Aplicação, Negócio e Persistência. Ele mostra a dependência entre as classes e a separação de responsabilidades.
+Esse diagrama representa a arquitetura em camadas de um sistema de biblioteca, segundo uma estrutura em quatro camadas Apresentação, Aplicação, Negócio e Persistência. Ele mostra a dependência entre os pacotes e a separação de responsabilidades.
 
 <h3><strong>Camadas da Arquitetura e Suas Funções</strong></h3>
 <h4>1. <strong>Apresentação</strong></h4>
@@ -10,18 +10,18 @@ Esse diagrama representa a arquitetura em camadas de um sistema de biblioteca, s
 <p>Interface com o usuário.</p>
 </li>
 <li>
-<p>Classes:</p>
+<p>Pacotes (Relacionados a Empréstimo e Biblioteca):</p>
 <ul>
 <li>
 <p>UIGerenciadorEmprestimo</p>
 </li>
 <li>
-<p>UIGerenciadorAcervo</p>
+<p>UIGerenciadorBiblioteca</p>
 </li>
 </ul>
 </li>
 <li>
-<p>Essas classes dependem de controladores da camada de Aplicação.<br> Responsável por interações com o usuário.</p>
+<p>Esses pacotes dependem de controladores da camada de Aplicação.<br> Responsável por interações com o usuário.</p>
 </li>
 </ul>
 <h4>2. <strong>Aplicação</strong></h4>
@@ -30,18 +30,18 @@ Esse diagrama representa a arquitetura em camadas de um sistema de biblioteca, s
 <p>Contém a lógica de coordenação do sistema.</p>
 </li>
 <li>
-<p>Classes:</p>
+<p>Pacotes (Relacionados a Empréstimo e Biblioteca):</p>
 <ul>
 <li>
-<p>ControladorEmprestimo</p>
+<p>controladorEmprestimo</p>
 </li>
 <li>
-<p>ControladorBiblioteca</p>
+<p>controladorBiblioteca</p>
 </li>
 </ul>
 </li>
 <li>
-<p>Essas classes orquestram a lógica de negócio, interagindo com as classes da camada de Negócio e, eventualmente, com a de Persistência.<br>Responsável por coordenar as ações do sistema conforme as requisições da camada de apresentação.</p>
+<p>Esses pacotes orquestram a lógica de negócio, interagindo com os pacotes da camada de Negócio e, eventualmente, com a de Persistência.<br>Responsável por coordenar as ações do sistema conforme as requisições da camada de apresentação.</p>
 </li>
 </ul>
 
@@ -51,7 +51,7 @@ Esse diagrama representa a arquitetura em camadas de um sistema de biblioteca, s
 <p>Contém as entidades do domínio e a regra de negócio.</p>
 </li>
 <li>
-<p>Classes:</p>
+<p>Pacotes (Relacionados a Empréstimo, Cliente e Biblioteca):</p>
 <ul>
 <li>
 <p>Emprestimo</p>
@@ -60,7 +60,7 @@ Esse diagrama representa a arquitetura em camadas de um sistema de biblioteca, s
 <p>Cliente</p>
 </li>
 <li>
-<p>Livro</p>
+<p>Biblioteca</p>
 </li>
 </ul>
 </li>
@@ -75,7 +75,7 @@ Esse diagrama representa a arquitetura em camadas de um sistema de biblioteca, s
 <p>Camada responsável por acesso a dados (banco de dados, arquivos, etc.).</p>
 </li>
 <li>
-<p>Classes:</p>
+<p>Pacotes (Relacionados a Empréstimo, Cliente e Biblioteca):</p>
 <ul>
 <li>
 <p>DAOEmprestimo</p>
@@ -84,7 +84,7 @@ Esse diagrama representa a arquitetura em camadas de um sistema de biblioteca, s
 <p>DAOCliente</p>
 </li>
 <li>
-<p>DAOAcervo</p>
+<p>DAOBiblioteca</p>
 </li>
 </ul>
 </li>
